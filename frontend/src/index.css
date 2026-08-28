@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-600 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-500;
+}
+
+/* Markdown styles inside messages */
+.prose-chat h1,
+.prose-chat h2,
+.prose-chat h3 {
+  @apply font-semibold text-slate-100 mt-3 mb-1;
+}
+.prose-chat p {
+  @apply my-1.5 leading-relaxed;
+}
+.prose-chat ul {
+  @apply list-disc pl-5 my-2;
+}
+.prose-chat ol {
+  @apply list-decimal pl-5 my-2;
+}
+.prose-chat code {
+  @apply bg-slate-800 px-1.5 py-0.5 rounded text-sm text-sky-300;
+}
+.prose-chat pre {
+  @apply bg-slate-900 p-3 rounded-lg overflow-x-auto my-2 text-sm;
+}
+.prose-chat a {
+  @apply text-sky-400 underline;
+}
+.prose-chat strong {
+  @apply font-semibold text-white;
+}
